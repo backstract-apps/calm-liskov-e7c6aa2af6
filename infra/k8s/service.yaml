@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: calm-liskov-e7c6aa2af6-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: calm-liskov-e7c6aa2af6
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
